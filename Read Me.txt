@@ -1,0 +1,20 @@
+Financial Budget vs Actual Analysis (Excel + Power BI)
+
+Objective
+To analyze 3 years of financial budget vs actual data across 5 departments and identify overspending and variance trends.
+
+Tools Used
+- Excel (SUMIFS, Pivot Tables)
+- Power BI (DAX, Data Modeling, Visualization)
+
+Key Features
+- Budget vs Actual variance analysis
+- Department-wise performance tracking
+- Monthly trend analysis
+- Interactive slicers and KPIs
+
+Dashboard Preview
+[Dashboard](Screenshots/dashboard.png)
+
+Skills Demonstrated
+Excel | Power BI | DAX | Financial Analysis | Data Visualization
